@@ -106,7 +106,6 @@ His own choices (2026-12-23): fierce adult wolf (version 3 was too cute), thicke
 - Breathing uses rib bones that slide, because Roblox bones do not scale. Eyelids slide too.
 - When he sleeps, some chest fur goes up to 1 stud into the ground.
 - Versions 2 and 3 are kept.
-- Viewer: (private viewer link removed)rtifact/3G4u9TCsRpQkvRBefDtLfP
 - Not in Roblox Studio yet, not tested on a phone. Studio is on hold: rami said "wait before studio" (2026-12-23).
 - How he was made, step by step: [[Creature Workflow#How the hellhound was made]].
 

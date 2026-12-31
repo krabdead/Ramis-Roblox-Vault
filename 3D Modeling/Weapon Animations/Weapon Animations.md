@@ -20,7 +20,6 @@ Rules that fit any weapon.
 - [[Scythe M1 and M2 Animation Prompt]] (replaced by the combined prompt)
 
 ## General rules
-Full write-up with tables: (private viewer link removed)rtifact/NTMyfe75NRdy2Z4T6udgXb
 
 ### From sources (not yet tested in our game)
 - An attack is wind-up, a very short hit, then recovery. Enemy wind-up at least about 0.25 s. [source](https://gdkeys.com/keys-to-combat-design-1-anatomy-of-an-attack/)

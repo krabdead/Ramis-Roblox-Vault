@@ -15,7 +15,7 @@ For human NPCs on an R6 body. Before any NPC code, the design is explained and r
 - **With the gray NPC:** the list of what each skill changed, fitting skills not used and why, and a wireframe.
 
 ## Steps
-1. **Idea:** role (bandit, shopkeeper, villager and so on), kingdom, enemy or friendly, and normal or boss.
+1. **Idea:** role (bandit, shopkeeper, villager and so on), area, enemy or friendly, and normal or boss.
 2. **Reuse first:** hair, faces, clothes, armor and weapons we already have, on an R6 body, with the existing animations.
 3. **Sheet only for what is missing,** following the Sheet prompt rules in [[3D Modeling]]. rami makes it and says go.
 4. **Palette:** about 3 options, rami picks one.

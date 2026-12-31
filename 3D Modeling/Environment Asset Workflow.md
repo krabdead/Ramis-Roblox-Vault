@@ -38,7 +38,7 @@ Style: smooth stylized shapes, anime colors with PBR maps, thin drawn lines, no 
 12. **rami's yes,** then the kit is ready for the map.
 
 ## Free models
-Use free models only as blockout placeholders, or after a full script scan and a license check ([[3D Modeling]] and the research file, section 5). Our own kit is used for landmarks, the center kingdom and hell.
+Use free models only as blockout placeholders, or after a full script scan and a license check ([[3D Modeling]] and the research file, section 5). Our own kit is used for landmarks, landmarks.
 
 ## Style (rami, 2026-12-25: "i want it to be in our style")
 Every kit is in the game's own style: smooth stylized shapes, anime colors with PBR maps, thin drawn lines, no black outline, big clean shapes. See [[Environment Kits]] for the 8 kits.

@@ -1,7 +1,6 @@
 # Combat Plan
 
 Status: **parked. rami, 2026-12-24: "i dont want the fight yet". Build and upload nothing until rami brings it up. The plan passed the project check.**
-Full plan: (private viewer link removed)rtifact/62ua2FZMPo2jN9z7hDVx2r
 
 - First step: a small real fight, the scythe's four M1 hits against one practice enemy that flinches, gets pushed, falls and hits back.
 - One shared Combat module, weapons as data. Hit test is one box per hit, placed in the Explorer. The server decides everything.

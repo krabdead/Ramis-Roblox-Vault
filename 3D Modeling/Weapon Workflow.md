@@ -35,7 +35,6 @@ The steps for making every weapon (2026-12-23). The first weapon is the **crimso
 
 ## First weapon: crimson skull scythe
 Built 2026-12-23. **Waiting for rami's review.** Not in Studio.
-- Page: (private viewer link removed)rtifact/DxVuCkgkT8EAVUao1btjpp
 - Files: `Models\Scythe`. Run order: `depth_sculpt.py`, `build_scythe.py`, `pictures.py` (gray, then color), `anim_scythe.py`, `make_page_data.js`.
 - Size: 10 studs tall, 7.5 wide (42 sheet pixels per stud). The hands are 3 studs apart.
 - 7,844 triangles, 2,678 of them outline. 7 meshes, one 1024 texture.

@@ -88,7 +88,6 @@ Each new hit restarts the reaction from the current pose with zero cross-fade. I
 - [Procedural hit reactions](https://ironsami-studio.gitbook.io/proceduralhitreactions/recipes-and-workflows)
 - [Roblox procedural animation](https://devforum.roblox.com/t/procedural-animation-what-it-is-and-how-to-do-it/564782)
 - [Roblox combat tips](https://devforum.roblox.com/t/any-tips-for-making-good-combat-animations/1413578)
-- [Scythe doc]((private viewer link removed)rtifact/NTMyfe75NRdy2Z4T6udgXb)
 
 Enemy hit sheets for the scythe: [[Scythe M1 and M2 Enemy Hit Prompts]].
 

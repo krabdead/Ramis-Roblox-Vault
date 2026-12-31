@@ -16,7 +16,7 @@ rami approved its look on 2026-12-23: "thats the style i always want". Compare n
 
 
 Fixed reference files in `Swords And Magic\Models\Hellhound`: `Hellhound_v4.blend`, `Hellhound_v4.glb`, `Hellhound_v4.fbx`, `Hellhound_v4_Color.png`, `Hellhound_v4_Jaw.png`, `build_hellhound_v4.py`.
-[3D viewer page]((private viewer link removed)rtifact/3G4u9TCsRpQkvRBefDtLfP) (it keeps changing, so go by the files).
+3D viewer page (it keeps changing, so go by the files).
 
 **What made it work**
 - Smooth sculpted anime shapes

@@ -2,7 +2,6 @@
 
 A first design with proposed numbers. Nothing is built, and the numbers are not final.
 
-Full document: (private viewer link removed)rtifact/P3eNwMLfszwgmLnENtvBie
 
 - One XP curve for character level (1 to 100) and mastery per weapon or magic school.
 - Gear: 6 tiers, crafted, then forged +0 to +10.

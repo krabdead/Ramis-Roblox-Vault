@@ -2,7 +2,7 @@
 
 rami (2026-12-29): a stats window in the same panel style with **strength, dexterity, intelligence, vitality**, and a second tab with **combined stats** (crit chance, crit damage, dodge and so on). "only make it an artifact for now": nothing in Studio yet.
 
-**Preview:** (private viewer link removed)rtifact/KBtAGA8yQzXhddZHv5HimJ (source `stats-preview/`). Sample numbers. Not in Figma yet.
+**Preview:** (source `stats-preview/`). Sample numbers. Not in Figma yet.
 
 **Look (rami, 2026-12-29):** no black hole, "clean but with effects". Picked a mix of two blue variants (A1 and A4): royal blue into indigo, cyan to pink frame; strength red FF5A5F, dexterity blue 4C9BFF, intelligence purple B07CFF, vitality light green 7DFFA0. Background (rami: "so it wont be boring"): slow magic circle with runes, nebula clouds, twinkling and shooting stars, four crystal shards. All are pictures that turn, move or fade.
 

@@ -21,7 +21,6 @@ S = from the source. O = our suggestion, to test in Studio.
 
 | Magic | Shape | Movement | Rhythm | Extra | Source |
 |---|---|---|---|---|---|
-| Infinity | a tiny still black point with a thin crimson ring; a crimson-black singularity | everything around it bends toward it and freezes | a silent hold, then one wide cut or blast | nearby objects freeze in place | O |
 | Ice | prisms and shards | fast, overshoot, then a hold, then shatter | has a hold | shards fall, sinking cold mist | S |
 | Golden lightning | a jagged line that does not travel | strikes swap frame by frame | main strike, return stroke, a flicker after | ground cracks, crawling arcs | S (lightning); gold color O |
 | Divine light | a seal or a pillar of light | falls or rises straight up | eases in, then holds | rising halos, twinkles | S (holy) |

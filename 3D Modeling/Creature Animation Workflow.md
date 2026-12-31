@@ -136,7 +136,7 @@ Also look at: grey render, all sides and top, open mouth, eyes half and fully sh
 - FBX settings: scale option "FBX Units Scale" (or it can import 100 times too big), Add Leaf Bones off, textures embedded, normal lit materials. For clips: Bake Animation on, All Actions off, NLA Strips off, Simplify 0.
 
 ### Viewer page
-- [Hellhound model viewer]((private viewer link removed)rtifact/3G4u9TCsRpQkvRBefDtLfP), from `viewer\index.html`, `model.js` and `turn.png`. The rig script writes `model.js`.
+- Hellhound model viewer, from `viewer\index.html`, `model.js` and `turn.png`. The rig script writes `model.js`.
 - three.js plays the GLB. Buttons: each clip, slow motion, pause, camera views, open mouth, grey sculpt, light, outline, triangles, spin. The floor moves at the matching speed, so sliding paws would show.
 - Test it on a local page first, then update the same page. Never make a second one.
 

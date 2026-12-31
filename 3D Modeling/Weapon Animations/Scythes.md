@@ -55,7 +55,7 @@ They start 9 studs apart. The values live in `Models/Scythe/Attacks.json` and `E
 - Check every frame with points along the whole handle, down to the spike. Leaving out the last stud hid the worst overlap.
 
 ## Attacks (first research: five-hit combo)
-Research suggestions only. Nothing here is tested or picked by rami. Full tables: (private viewer link removed)rtifact/NTMyfe75NRdy2Z4T6udgXb
+Research suggestions only. Nothing here is tested or picked by rami. Full tables: 
 
 ### Combo (wind-up / swing / recovery in seconds)
 1. Flat sweep: .12 / .10 / .20

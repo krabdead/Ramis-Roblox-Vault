@@ -1,6 +1,5 @@
 # To-Do
 
-Copied from the task board on 2026-12-23: (private viewer link removed)rtifact/DhTce9ghptCki1kFdHDyJ5
 
 ## In progress
 - [ ] Levels and player progression ([[Progression and Crafting]])

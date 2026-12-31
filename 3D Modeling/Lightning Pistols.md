@@ -16,7 +16,6 @@
 - Glowing blue, with lighting. The glow is lightning, in the same style as the rest of the game ([[VFX Style]]).
 
 ## Model (2026-12-24)
-- Page: (private viewer link removed)rtifact/MBN8Nrdm1RCSZaNLG5CYD3
 - Files: `Models\LightningPistols`. Run order: `build_pistols.py` (models, bones, clip, exports), `pictures.py` (check pictures; `-- join` checks the clip), `hold_player.py`, `make_page_data.js`.
 - Pistol 2.4 studs long, rifle 4.6. The first version (3.5 and 6.6) was too big (rami). The sizes in the script are the old ones, `SIZE = .7` in `build_pistols.py` shrinks everything at the end; the other files follow it by themselves. Origin at the (rear) grip.
 - Triangles with outline: pistol 9,316, rifle 18,940, joining model 25,276 (it holds both whole pistols and the new pieces).

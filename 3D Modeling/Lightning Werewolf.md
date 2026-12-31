@@ -52,8 +52,8 @@ rami: "sculpt everything not just the mane". Work copy only: the painted and rig
 - The halo in the pictures is drawn after the render. In the game that is Roblox's bloom.
 
 ## Page
-- Newest: [transformation and moves]((private viewer link removed)rtifact/Bt68Tw9V1CUF1jzfmiHFBx) (private, 2026-12-29). The ground moves under him at his own speed.
-- First page, still with the rough test: [Lightning werewolf]((private viewer link removed)rtifact/2Kt9xCweQLGAaZ2eLDBZT8). It was found **public** on 2026-12-28, so it is only updated on rami's yes: both forms, back bolts, pistols and player on and off, close-ups. Files in `Models/Werewolf/viewer`, packed by `export_page.py`.
+- Newest: transformation and moves (2026-12-29). The ground moves under him at his own speed.
+- First page, still with the rough test: Lightning werewolf. It was found **public** on 2026-12-28, so it is only updated on rami's yes: both forms, back bolts, pistols and player on and off, close-ups. Files in `Models/Werewolf/viewer`, packed by `export_page.py`.
 - Open question to rami (2026-12-28): back bolts stay solid, become a lightning effect in Studio, or go.
 
 ## Animation plan (rami's yes, 2026-12-28: "yes upright")
